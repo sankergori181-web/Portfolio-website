@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gowrishankar H — Data Analyst & AI/ML Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio website for Gowrishankar H, B.Tech CSE (AI & ML) student at REVA University specializing in Python, SQL, Supabase, and Data Analysis."
+    />
+    <meta property="og:title" content="Gowrishankar H — Data Analyst & AI/ML Portfolio" />
+    <meta
+      property="og:description"
+      content="Where Raw Numbers Speak Logic. Explore projects, technical skills, education, and resume of Gowrishankar H."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <canvas id="constellation-canvas" aria-hidden="true"></canvas>
+    <div class="ambient-blooms" aria-hidden="true">
+      <div class="bloom bloom-top"></div>
+      <div class="bloom bloom-mid"></div>
+      <div class="bloom bloom-bottom"></div>
+    </div>
+
+    <!-- Top Navigation Bar (3-zone contract) -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#about" class="brand-mark" aria-label="Gowrishankar H Home">GSH</a>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="#about" class="nav-link active">About</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#resume" class="nav-link">Resume</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="https://github.com/sankergori181"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="github-action"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+              />
+            </svg>
+            <span>GitHub</span>
+          </a>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="#about" class="mobile-nav-link">About</a>
+          <a href="#education" class="mobile-nav-link">Education</a>
+          <a href="#skills" class="mobile-nav-link">Skills</a>
+          <a href="#projects" class="mobile-nav-link">Projects</a>
+          <a href="#resume" class="mobile-nav-link">Resume</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+          <a
+            href="https://github.com/sankergori181"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mobile-nav-link mobile-github"
+          >
+            GitHub Profile ↗
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section (#about) -->
+      <section id="about" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for Data Analyst Opportunities</span>
+            </div>
+
+            <p class="hero-greeting">HELLO, I'M</p>
+            <h1 class="hero-name">GOWRISHANKAR H</h1>
+            <p class="hero-role">&lt; Data Analyst &amp; AI/ML &gt;</p>
+
+            <div class="hero-highlights">
+              <article class="glass-card highlight-card">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                  </svg>
+                </div>
+                <div class="highlight-text">
+                  <h2 class="highlight-title">REVA University</h2>
+                  <p class="highlight-sub">B.Tech CSE (AI &amp; ML) • Expected Graduation: 2029</p>
+                </div>
+              </article>
+
+              <article class="glass-card highlight-card">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                    <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+                  </svg>
+                </div>
+                <div class="highlight-text">
+                  <h2 class="highlight-title">Data &amp; Backend Focus</h2>
+                  <p class="highlight-sub">Python, SQL &amp; Supabase Workflows</p>
+                </div>
+              </article>
+            </div>
+
+            <p class="hero-summary">
+              <strong class="tagline-lead">Where Raw Numbers Speak Logic.</strong>
+              B.Tech student in Computer Science and Engineering (AI &amp; ML) at REVA University
+              (expected graduation 2029) with hands-on programming skills in Python, SQL, C, C++,
+              and Java, alongside backend data storage using Supabase. Experienced in building
+              practical IoT and software projects, and seeking a Data Analyst role or internship to
+              apply data querying, problem-solving, and analytical skills to real-world datasets.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn-primary-pill">
+                <span>VIEW PROJECTS</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#resume" class="btn-secondary-pill">RESUME PDF</a>
+            </div>
+          </div>
+
+          <!-- Futuristic Orbital Analytical Visual (No portrait/photo) -->
+          <div class="hero-visual" aria-label="Analytical Skills Orbit">
+            <div class="orbit-stage">
+              <div class="orbit-glow" aria-hidden="true"></div>
+
+              <!-- Concentric Dotted & Hairline Rings -->
+              <svg class="orbit-svg" viewBox="0 0 460 460" aria-hidden="true">
+                <defs>
+                  <radialGradient id="coreGrad" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#ff3ea5" stop-opacity="0.45" />
+                    <stop offset="65%" stop-color="#e879f9" stop-opacity="0.12" />
+                    <stop offset="100%" stop-color="#140521" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <circle cx="230" cy="230" r="205" class="ring ring-outer" />
+                <circle cx="230" cy="230" r="154" class="ring ring-mid" />
+                <circle cx="230" cy="230" r="102" class="ring ring-inner" />
+                <circle cx="230" cy="230" r="78" fill="url(#coreGrad)" />
+
+                <!-- Analytical Connector Vectors -->
+                <line x1="230" y1="230" x2="230" y2="38" class="node-line" />
+                <line x1="230" y1="230" x2="395" y2="128" class="node-line" />
+                <line x1="230" y1="230" x2="375" y2="335" class="node-line" />
+                <line x1="230" y1="230" x2="88" y2="338" class="node-line" />
+                <line x1="230" y1="230" x2="66" y2="132" class="node-line" />
+
+                <!-- Orbital Accent Dots -->
+                <circle cx="230" cy="25" r="4" class="orbit-dot" />
+                <circle cx="408" cy="230" r="3" class="orbit-dot" />
+                <circle cx="98" cy="395" r="3.5" class="orbit-dot" />
+              </svg>
+
+              <!-- Central Analytical Core -->
+              <div class="orbit-core">
+                <div class="core-bars" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="core-label">AI &amp; ML</span>
+                <span class="core-sub" id="orbit-focus-readout">Analytical Core</span>
+              </div>
+
+              <!-- Floating Dark Glass Skill Pills -->
+              <button
+                type="button"
+                class="orbit-pill pill-top"
+                data-node-info="Core Scripting &amp; DSA"
+              >
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span>Python</span>
+              </button>
+
+              <button
+                type="button"
+                class="orbit-pill pill-right-top"
+                data-node-info="Relational Querying"
+              >
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span>SQL</span>
+              </button>
+
+              <button
+                type="button"
+                class="orbit-pill pill-right-bottom"
+                data-node-info="Cloud Postgres &amp; Storage"
+              >
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span>Supabase</span>
+              </button>
+
+              <button
+                type="button"
+                class="orbit-pill pill-left-bottom"
+                data-node-info="Data Insights &amp; Logic"
+              >
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span>Data Analysis</span>
+              </button>
+
+              <button
+                type="button"
+                class="orbit-pill pill-left-top"
+                data-node-info="B.Tech CSE • Batch 2029"
+              >
+                <span class="pill-dot" aria-hidden="true"></span>
+                <span>REVA University</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education & Certification (#education) -->
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Academic Path &amp; Credentials</p>
+            <h2 class="section-title">Education &amp; Certification</h2>
+          </div>
+
+          <div class="edu-grid">
+            <article class="glass-card edu-card">
+              <div class="card-top-meta">
+                <span class="meta-label">Undergraduate Degree</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="meta-year">Expected Graduation: 2029</span>
+              </div>
+              <h3 class="card-title">B.Tech – Computer Science &amp; Engineering (AI &amp; ML)</h3>
+              <p class="card-institution">REVA University, Bengaluru, Karnataka</p>
+              <p class="card-desc">
+                Pursuing foundational and applied coursework in artificial intelligence, machine
+                learning, algorithms, and structured database systems.
+              </p>
+            </article>
+
+            <article class="glass-card edu-card">
+              <div class="card-top-meta">
+                <span class="meta-label">Pre-University</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="meta-year">Expected Graduation: 2029</span>
+              </div>
+              <h3 class="card-title">Pre-University Education (1st &amp; 2nd PUC)</h3>
+              <p class="card-institution">REVA Independent PU College, Karnataka</p>
+              <p class="card-desc">
+                Built a rigorous analytical foundation in mathematics, physics, and computer science
+                principles prior to engineering studies.
+              </p>
+            </article>
+
+            <article class="glass-card edu-card edu-cert">
+              <div class="card-top-meta">
+                <span class="meta-label">Verified Certification</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span class="meta-year">Udemy</span>
+              </div>
+              <h3 class="card-title">The Complete Data Structures and Algorithms in Python</h3>
+              <p class="card-institution">Udemy Online Certification</p>
+              <p class="card-desc">
+                Comprehensive mastery of algorithmic problem-solving, recursion, trees, graphs,
+                searching, sorting, and time-space complexity analysis in Python.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills & Strengths (#skills) -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Core Capabilities</p>
+            <h2 class="section-title">Technical Skills &amp; Strengths</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="glass-card skill-card">
+              <h3 class="skill-category">Programming Languages</h3>
+              <ul class="skill-token-list">
+                <li>Python</li>
+                <li>SQL</li>
+                <li>C</li>
+                <li>C++</li>
+                <li>Java</li>
+              </ul>
+            </article>
+
+            <article class="glass-card skill-card">
+              <h3 class="skill-category">Databases &amp; Backend</h3>
+              <ul class="skill-token-list">
+                <li>SQL</li>
+                <li>Supabase</li>
+              </ul>
+              <p class="skill-note">
+                Schema design, structured data ingestion, relational queries, and clean record
+                retrieval.
+              </p>
+            </article>
+
+            <article class="glass-card skill-card">
+              <h3 class="skill-category">Core Domains</h3>
+              <ul class="skill-token-list">
+                <li>Data Analysis</li>
+                <li>Database Management</li>
+                <li>IoT Systems</li>
+                <li>Problem Solving</li>
+              </ul>
+            </article>
+          </div>
+
+          <article class="glass-card strengths-banner">
+            <div class="strengths-content">
+              <h3 class="card-title">Key Strengths &amp; Activities</h3>
+              <p class="strengths-copy">
+                Strong foundation in multi-language programming (Python, C, C++, Java) and
+                relational database querying (SQL, Supabase); hands-on experience bridging
+                sensor/application data collection with automated reporting and alerting workflows.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects (#projects) -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="section-header">
+              <p class="section-kicker">Selected Engineering Work</p>
+              <h2 class="section-title">Projects</h2>
+            </div>
+
+            <div class="filter-tabs" role="tablist" aria-label="Filter projects by domain">
+              <button
+                type="button"
+                class="filter-tab active"
+                data-filter="all"
+                role="tab"
+                aria-selected="true"
+              >
+                All Projects
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-filter="iot"
+                role="tab"
+                aria-selected="false"
+              >
+                IoT &amp; Alerts
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-filter="data"
+                role="tab"
+                aria-selected="false"
+              >
+                Python &amp; Data
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <article class="glass-card project-card" data-category="iot">
+              <div class="project-header">
+                <span class="project-index">Project 01</span>
+                <span class="project-stack-line">C/C++ · IoT Sensors · Telegram Bot API</span>
+              </div>
+              <h3 class="project-title">
+                IoT-Based Fire Alarm System with Telegram Notification
+              </h3>
+              <p class="project-desc">
+                Developed a real-time fire and smoke detection system using IoT sensors and
+                microcontroller programming to continuously monitor environmental conditions.
+                Integrated automated Telegram Bot notifications to deliver instant mobile alerts
+                upon detecting hazardous temperature or smoke thresholds.
+              </p>
+              <div class="project-footer">
+                <span class="project-highlight">Real-time sensor telemetry &amp; alerting</span>
+              </div>
+            </article>
+
+            <article class="glass-card project-card" data-category="data">
+              <div class="project-header">
+                <span class="project-index">Project 02</span>
+                <span class="project-stack-line">Python · SQL / Supabase</span>
+              </div>
+              <h3 class="project-title">Plant Care Management System</h3>
+              <p class="project-desc">
+                Built a structured plant care application to track plant health parameters, watering
+                schedules, and maintenance logs. Designed database records to store and retrieve
+                plant care routines and condition tracking data cleanly.
+              </p>
+              <div class="project-footer">
+                <span class="project-highlight">Relational schema &amp; structured tracking</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resume Section (#resume) -->
+      <section id="resume" class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="section-header">
+              <p class="section-kicker">Curriculum Vitae</p>
+              <h2 class="section-title">Resume Summary</h2>
+            </div>
+            <button type="button" id="print-resume-btn" class="btn-primary-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9" />
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                <rect x="6" y="14" width="12" height="8" />
+              </svg>
+              <span>Print / Save Resume as PDF</span>
+            </button>
+          </div>
+
+          <article class="glass-card resume-sheet" id="resume-sheet">
+            <div class="resume-sheet-top">
+              <div>
+                <h3 class="resume-name">Gowrishankar H</h3>
+                <p class="resume-headline">
+                  B.Tech CSE (AI &amp; ML) Student · Aspiring Data Analyst
+                </p>
+              </div>
+              <div class="resume-contact-meta">
+                <span>Karnataka, India</span>
+                <span aria-hidden="true">·</span>
+                <span>sankergori181@gmail.com</span>
+                <span aria-hidden="true">·</span>
+                <span>+91 6262405690</span>
+                <span aria-hidden="true">·</span>
+                <span>github.com/sankergori181</span>
+              </div>
+            </div>
+
+            <div class="resume-divider"></div>
+
+            <div class="resume-columns">
+              <div class="resume-col">
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Education</h4>
+                  <ul class="resume-list">
+                    <li>
+                      <strong>B.Tech – Computer Science &amp; Engineering (AI &amp; ML)</strong>
+                      <span>REVA University, Bengaluru, Karnataka · Expected Graduation: 2029</span>
+                    </li>
+                    <li>
+                      <strong>Pre-University Education (1st &amp; 2nd PUC)</strong>
+                      <span>REVA Independent PU College, Karnataka · Expected Graduation: 2029</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Certification</h4>
+                  <ul class="resume-list">
+                    <li>
+                      <strong>The Complete Data Structures and Algorithms in Python</strong>
+                      <span>Udemy</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Technical Skills</h4>
+                  <div class="resume-skills-list">
+                    <p><strong>Languages:</strong> Python, SQL, C, C++, Java</p>
+                    <p><strong>Databases &amp; Backend:</strong> SQL, Supabase</p>
+                    <p>
+                      <strong>Domains:</strong> Data Analysis, Database Management, IoT Systems,
+                      Problem Solving
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resume-col">
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Projects</h4>
+                  <ul class="resume-list">
+                    <li>
+                      <strong>IoT-Based Fire Alarm System with Telegram Notification</strong>
+                      <span class="resume-stack">C/C++, IoT Sensors, Telegram Bot API</span>
+                      <p>
+                        Real-time fire and smoke detection using IoT sensors and microcontroller
+                        programming with automated Telegram Bot mobile alerts on hazardous thresholds.
+                      </p>
+                    </li>
+                    <li>
+                      <strong>Plant Care Management System</strong>
+                      <span class="resume-stack">Python, SQL / Supabase</span>
+                      <p>
+                        Structured plant care tracking application managing health parameters,
+                        watering schedules, and maintenance logs with clean relational database
+                        storage and retrieval.
+                      </p>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="resume-block">
+                  <h4 class="resume-block-title">Profile Summary</h4>
+                  <p class="resume-summary-text">
+                    Hands-on multi-language programmer and relational database builder bridging
+                    sensor/application data collection with automated reporting and alerting
+                    workflows. Seeking a Data Analyst role or internship to apply querying and
+                    analytical problem-solving to real-world datasets.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact Section (#contact) -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Get In Touch</p>
+            <h2 class="section-title">Contact</h2>
+          </div>
+
+          <div class="contact-grid">
+            <div class="glass-card contact-info-card">
+              <h3 class="card-title">Direct Channels</h3>
+              <p class="contact-intro">
+                Open to Data Analyst internships, entry-level analytical roles, and collaborative
+                software/IoT data projects.
+              </p>
+
+              <ul class="contact-details-list">
+                <li>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:sankergori181@gmail.com" class="contact-value"
+                    >sankergori181@gmail.com</a
+                  >
+                </li>
+                <li>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+916262405690" class="contact-value">+91 6262405690</a>
+                </li>
+                <li>
+                  <span class="contact-label">GitHub</span>
+                  <a
+                    href="https://github.com/sankergori181"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-value"
+                  >
+                    github.com/sankergori181
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Karnataka, India</span>
+                </li>
+              </ul>
+            </div>
+
+            <form class="glass-card contact-form" id="contact-form" novalidate>
+              <h3 class="card-title">Send a Message</h3>
+
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Your full name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell me about the opportunity or project..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn-primary-pill">
+                  <span>Send Message</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                </button>
+              </div>
+
+              <div
+                class="form-feedback"
+                id="form-feedback"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">© 2026 Gowrishankar H. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#resume">Resume</a>
+          <a href="https://github.com/sankergori181" target="_blank" rel="noopener noreferrer"
+            >GitHub</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
